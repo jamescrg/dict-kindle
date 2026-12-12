@@ -1,12 +1,12 @@
 # dict-kindle
 
-The German–English dictionary of `~/dict` and dict-android as a Kindle
+The German–English dictionary of `~/projects/dict` and dict-android as a Kindle
 dictionary: long-press a word in a German book and its entry comes up,
 inflected forms included ("ging" opens "gehen").
 
 - `build_kindle.py` writes the dictionary's source (an .opf and HTML with
   Kindle's index markup) from the database and the Kaikki download in
-  `~/dict/data`.
+  `~/projects/dict/data`.
 - Amazon's `kindlegen` compiles that into the .mobi. Amazon no longer offers
   it; `vendor/kindlegen/` holds version 2.9 for Linux from
   <https://archive.org/download/kindlegen2.9/kindlegen_linux_2.6_i386_v2_9.tar.gz>

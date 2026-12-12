@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Write the source of a Kindle German-English dictionary from the database of
-~/dict (or dict-android) and the Kaikki download it was built from.
+~/projects/dict (or dict-android) and the Kaikki download it was built from.
 
 Usage: python3 -I build_kindle.py DICT.db German.jsonl.gz OUT_DIR
 
